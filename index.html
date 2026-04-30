@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="{{ site.description | default: 'Competitive BGMI squad website with team highlights, tournaments, stats, and community links.' }}"
+    />
+    <title>BGMI Arena</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Teko:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="image.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="site-backdrop" aria-hidden="true"></div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="BGMI Arena home">
+          <img
+            class="brand-logo"
+            src="image.png"
+            alt="Battlegrounds Mobile India"
+          />
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-controls="site-nav"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav">
+          <a href="#top">Home</a>
+          <a href="#team">Team</a>
+          <a href="#join">Join Us</a>
+          <a href="#events">Events</a>
+          <a href="#leaderboard">Leaderboard</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <a class="header-cta" href="#join">Join Us</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">🔥 Rusher Battalion Squad</p>
+            <h1>
+              Dominate the Battleground with Our
+              <span>Rusher Battalion Squad</span>
+            </h1>
+            <p class="hero-text">
+              Join a competitive team, participate in tournaments, and prove
+              your skills in real battlegrounds.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#join">🎯 Join Team</a>
+              <a class="btn btn-secondary" href="#events">🏆 Explore Events</a>
+            </div>
+            <ul class="hero-tags" aria-label="Feature highlights">
+              <li>Competitive gameplay</li>
+              <li>Structured teamwork</li>
+              <li>Tournament focus</li>
+            </ul>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="hero-orb"></div>
+            <div class="hero-panel hero-panel-main">
+              <p class="panel-label">Who We Are</p>
+              <h2>Not just players</h2>
+              <p>
+                Not just players — we are competitors. Every match is a
+                mission, every drop is calculated.
+              </p>
+              <div class="panel-stats">
+                <div>
+                  <span>⚡ Playstyle</span>
+                  <strong>Smart Rotations</strong>
+                </div>
+                <div>
+                  <span>Push</span>
+                  <strong>Aggressive</strong>
+                </div>
+                <div>
+                  <span>Teamplay</span>
+                  <strong>Tactical</strong>
+                </div>
+              </div>
+            </div>
+            <div class="hero-panel hero-panel-side">
+              <p class="panel-label">🏆 Goal</p>
+              <strong>Dominate lobbies.</strong>
+              <span>Win tournaments. Build legacy.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="ticker section reveal">
+        <div class="container ticker-track" aria-label="Featured battlegrounds">
+          <span>IGL</span>
+          <span>SNIPER</span>
+          <span>ASSAULTER</span>
+          <span>SUPPORT</span>
+          <span>SCRIMS</span>
+          <span>TOURNAMENTS</span>
+        </div>
+      </section>
+
+      <section class="section" id="team">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">👥 Our Squad</p>
+            <h2>Our Squad <span>With In-Game Names</span></h2>
+            <p>
+              Our squad covers every key role needed to control the battleground,
+              from leadership and long-range picks to aggressive entries and
+              dependable support under pressure.
+            </p>
+          </div>
+
+          <div class="drops-grid team-grid" id="drops">
+            <article class="drop-card team-card reveal">
+              <div class="drop-art drop-art-ember team-photo-frame">
+                <img
+                  class="team-photo"
+                  src="BHANU.png"
+                  alt="Bhanu Asati holding a BGIS winner trophy"
+                />
+              </div>
+              <div class="drop-copy">
+                <p class="drop-kicker">🧠 IGL</p>
+                <h3>Bhanu Asati</h3>
+                <p class="team-ign">(Daku Dora)</p>
+                <p>
+                  Leads the team with smart rotations, sharp communication, and
+                  confident decision-making in high-pressure situations.
+                </p>
+                <p>
+                  Drives the squad with leadership and strategy to secure
+                  victories.
+                </p>
+              </div>
+            </article>
+
+            <article class="drop-card team-card reveal">
+              <div class="drop-art drop-art-frost team-photo-frame">
+                <img
+                  class="team-photo"
+                  src="RIO.png"
+                  alt="Shailesh Kastor in Rusher Battalion team image"
+                />
+              </div>
+              <div class="drop-copy">
+                <p class="drop-kicker">🎯 Sniper</p>
+                <h3>Shailesh Kastor</h3>
+                <p class="team-ign">(Rio)</p>
+                <p>
+                  Controls long-range fights with precision, punishes enemy
+                  positioning, and delivers crucial opening knocks.
+                </p>
+              </div>
+            </article>
+
+            <article class="drop-card team-card reveal">
+              <div class="drop-art drop-art-storm team-photo-frame">
+                <img
+                  class="team-photo"
+                  src="KESHAV.png"
+                  alt="Keshvendra Patel holding a BGIS winner trophy"
+                />
+              </div>
+              <div class="drop-copy">
+                <p class="drop-kicker">🔥 Assaulter</p>
+                <h3>Keshvendra Patel</h3>
+                <p class="team-ign">(Ka KESHAV)</p>
+                <p>
+                  Executes aggressive pushes, breaks enemy defenses, and
+                  dominates close-range combat with fast reactions.
+                </p>
+              </div>
+            </article>
+
+            <article class="drop-card team-card reveal">
+              <div class="drop-art team-art-bolt">
+                <img class="team-emblem" src="image.png" alt="" aria-hidden="true" />
+              </div>
+              <div class="drop-copy">
+                <p class="drop-kicker">🛡 Support</p>
+                <h3>Shivam Sahu</h3>
+                <p class="team-ign">(My Father)</p>
+                <p>
+                  Strengthens the team with perfect utility usage, timely
+                  revives, and consistent support during intense fights.
+                </p>
+              </div>
+            </article>
+
+            <article class="drop-card team-card reveal">
+              <div class="drop-art team-art-ember">
+                <img class="team-emblem" src="image.png" alt="" aria-hidden="true" />
+              </div>
+              <div class="drop-copy">
+                <p class="drop-kicker">🛡 Support</p>
+                <h3>Sanket Gupta</h3>
+                <p class="team-ign">(Mera Pyara Babu)</p>
+                <p>
+                  Provides reliable backup with smart positioning, utility
+                  control, and ensures team stability in critical moments.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section promo-section">
+        <div class="container promo-grid">
+          <div class="promo-copy reveal">
+            <p class="eyebrow">🎮 About Rusher Battalion</p>
+            <h2>Elite Squad. Tactical Excellence. Tournament Glory.</h2>
+            <p>
+              Rusher Battalion Squad is a premier BGMI esports organization built for disciplined team fights, smart rotations, and clutch finishes under elite pressure.
+            </p>
+            <p>
+              We compete at the highest level, face stronger lobbies, and test our end-game coordination against the best squads. Our mission is to prove our dominance in every tournament we enter.
+            </p>
+            <div class="promo-stats">
+              <div class="stat-item">
+                <span class="stat-number">150+</span>
+                <span class="stat-label">Tournaments Played</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">45+</span>
+                <span class="stat-label">Victory Chicken Dinners</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">4.5</span>
+                <span class="stat-label">Elite K/D Ratio</span>
+              </div>
+            </div>
+            <div class="promo-highlights">
+              <div class="highlight-item">
+                <span class="highlight-icon">⚡</span>
+                <strong>Light-Fast Rotations</strong>
+                <span>Strategic map control</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon">🎯</span>
+                <strong>Precision Shooting</strong>
+                <span>Elite marksmanship skills</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon">🛡</span>
+                <strong>Team Synergy</strong>
+                <span>Perfect coordination</span>
+              </div>
+            </div>
+            <a class="btn btn-primary" href="#events">🏆 Join Tournaments</a>
+          </div>
+
+          <div class="video-card reveal" aria-label="Team showcase">
+            <a href="https://www.youtube.com/@CodeXGamerVlogs" target="_blank" rel="noreferrer" class="video-link" style="text-decoration: none;">
+              <div class="video-screen" style="background: linear-gradient(135deg, #ff6b6b 0%, #4ecdc4 50%, #45b7d1 100%); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; position: relative;">
+                <div class="video-content">
+                  <div class="video-icon">🏆</div>
+                  <h3 style="color: white; font-size: 1.8rem; font-weight: bold; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); margin: 0 0 0.5rem 0;">
+                    Rusher Battalion
+                  </h3>
+                  <p style="color: rgba(255,255,255,0.9); font-size: 0.9rem; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); margin: 0;">
+                    Elite BGMI Esports Squad
+                  </p>
+                  <div class="video-stats">
+                    <span class="video-stat">🔥 150K+ Views</span>
+                    <span class="video-stat">👥 45+ Wins</span>
+                  </div>
+                </div>
+                <div class="video-overlay"></div>
+                <button class="play-button" type="button" aria-label="Watch team highlights">
+                  <span></span>
+                </button>
+              </div>
+            </a>
+            <div class="video-caption">
+              <strong>🔥 Team Highlights</strong>
+              <span>Elite gameplay, tournament victories, and squad dominance</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="events">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">🏆 Upcoming Events Preview</p>
+            <h2>Upcoming Tournaments</h2>
+            <p>
+              Participate in our upcoming BGMI tournaments and compete against
+              top players. Show your skills and win exciting rewards.
+            </p>
+          </div>
+
+          <div class="matches-grid">
+            <article class="match-card event-card reveal">
+              <div class="event-header">
+                <div class="event-date">
+                  <span class="event-icon">🏆</span>
+                  <p class="drop-kicker">May 12, 2026</p>
+                </div>
+                <div class="event-image" style="background: linear-gradient(135deg, #ff6b6b 0%, #4ecdc4 100%); display: flex; align-items: center; justify-content: center;">
+                  <div style="text-align: center; color: white; font-size: 3rem;">
+                    🏆
+                  </div>
+                </div>
+              </div>
+              <h3>BGMI Squad Showdown</h3>
+              <p class="event-copy">
+                A high-intensity squad event built for disciplined team fights,
+                smart rotations, and clutch finishes under elite pressure.
+              </p>
+              <div class="event-meta-grid">
+                <div>
+                  <span>Mode</span>
+                  <strong>Squad TPP</strong>
+                </div>
+                <div>
+                  <span>Map Pool</span>
+                  <strong>Erangel + Miramar</strong>
+                </div>
+              </div>
+              <div class="match-actions">
+                <a class="btn btn-primary btn-small" href="#register">Register Now</a>
+                <a class="btn btn-ghost btn-small" href="#leaderboard">View Details</a>
+              </div>
+            </article>
+
+            <article class="match-card event-card reveal accent-card">
+              <div class="event-header">
+                <div class="event-date">
+                  <span class="event-icon">🎯</span>
+                  <p class="drop-kicker">May 21, 2026</p>
+                </div>
+                <div class="event-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center;">
+                  <div style="text-align: center; color: white; font-size: 3rem;">
+                    🎯
+                  </div>
+                </div>
+              </div>
+              <h3>Pro League Clash</h3>
+              <p class="event-copy">
+                Face stronger lobbies, test your end-game coordination, and
+                prove your squad can handle elite pressure in intense battles.
+              </p>
+              <div class="event-meta-grid">
+                <div>
+                  <span>Mode</span>
+                  <strong>Invitational</strong>
+                </div>
+                <div>
+                  <span>Map Pool</span>
+                  <strong>Sanhok + Livik</strong>
+                </div>
+              </div>
+              <div class="match-actions">
+                <a class="btn btn-primary btn-small" href="#register">Register Now</a>
+                <a class="btn btn-ghost btn-small" href="#leaderboard">View Details</a>
+              </div>
+            </article>
+
+            <article class="match-card event-card reveal">
+              <div class="event-header">
+                <div class="event-date">
+                  <span class="event-icon">🏅</span>
+                  <p class="drop-kicker">June 03, 2026</p>
+                </div>
+                <div class="event-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); display: flex; align-items: center; justify-content: center;">
+                  <div style="text-align: center; color: white; font-size: 3rem;">
+                    🏅
+                  </div>
+                </div>
+              </div>
+              <h3>Community Cup Finals</h3>
+              <p class="event-copy">
+                An open battleground for rising players to challenge top squads
+                and push for exciting community rewards in competitive matches.
+              </p>
+              <div class="event-meta-grid">
+                <div>
+                  <span>Mode</span>
+                  <strong>Open Cup</strong>
+                </div>
+                <div>
+                  <span>Map Pool</span>
+                  <strong>Classic Rotation</strong>
+                </div>
+              </div>
+              <div class="match-actions">
+                <a class="btn btn-primary btn-small" href="#register">Register Now</a>
+                <a class="btn btn-ghost btn-small" href="#leaderboard">View Details</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section leaderboard-section" id="leaderboard">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">📊 Stats Section</p>
+            <h2>Team Performance Snapshot</h2>
+            <p>
+              A quick look at the numbers that define our grind, consistency,
+              and tournament mindset.
+            </p>
+          </div>
+
+          <div class="stats-grid">
+            <article class="stat-card reveal">
+              <span class="stat-icon">1</span>
+              <strong>150+</strong>
+              <p>🎮 Matches Played</p>
+            </article>
+            <article class="stat-card reveal">
+              <span class="stat-icon">2</span>
+              <strong>45+</strong>
+              <p>🏆 Wins</p>
+            </article>
+            <article class="stat-card reveal">
+              <span class="stat-icon">3</span>
+              <strong>20+</strong>
+              <p>👥 Active Players</p>
+            </article>
+            <article class="stat-card reveal">
+              <span class="stat-icon">4</span>
+              <strong>4.5 Avg</strong>
+              <p>🔥 K/D Record</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section join-section" id="join">
+        <div class="container">
+          <div class="cta-card reveal">
+            <div class="cta-copy">
+              <p class="eyebrow">🎯 Call To Action</p>
+              <h2>Ready to join the squad and prove your skills?</h2>
+              <p>
+                We are looking for disciplined BGMI players who want real
+                practice, strong teamwork, and a chance to compete on bigger
+                stages.
+              </p>
+            </div>
+            <div class="cta-side">
+              <a class="btn btn-primary" href="#contact">👉 Apply Now</a>
+              <div class="pill-row" aria-label="Open roles">
+                <button class="pill active" type="button">IGL</button>
+                <button class="pill" type="button">Sniper</button>
+                <button class="pill" type="button">Assaulter</button>
+                <button class="pill" type="button">Support</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="gallery">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">🌐 Community Section</p>
+            <h2>Join our gaming community</h2>
+            <p>
+              Join our gaming community to stay updated with matches, events,
+              and team activities.
+            </p>
+          </div>
+
+          <div class="stories-grid">
+            <article class="story-card reveal">
+              <div class="story-thumb" style="background: linear-gradient(135deg, #ff6b6b 0%, #4ecdc4 100%); display: flex; align-items: center; justify-content: center;">
+                <div style="text-align: center; color: white; font-size: 2.5rem;">
+                  🎮
+                </div>
+              </div>
+              <span class="story-tag">Gallery</span>
+              <h3>Scrim room highlights</h3>
+              <p>
+                Daily lobby snapshots, tactical setups, and standout moments
+                from our practice blocks.
+              </p>
+            </article>
+
+            <article class="story-card reveal">
+              <div class="story-thumb" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center;">
+                <div style="text-align: center; color: white; font-size: 2.5rem;">
+                  🏆
+                </div>
+              </div>
+              <span class="story-tag">Gallery</span>
+              <h3>Tournament day energy</h3>
+              <p>
+                Match-day scenes, team focus, and intensity that comes with
+                competing against top players.
+              </p>
+            </article>
+
+            <article class="story-card reveal">
+              <div class="story-thumb" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); display: flex; align-items: center; justify-content: center;">
+                <div style="text-align: center; color: white; font-size: 2.5rem;">
+                  🏅
+                </div>
+              </div>
+              <span class="story-tag">Gallery</span>
+              <h3>Victory and community moments</h3>
+              <p>
+                Wins, squad celebrations, and the community memories that keep
+                the grind worth it.
+              </p>
+            </article>
+          </div>
+
+          <div class="community-card reveal">
+            <div>
+              <h3>Stay connected with every match and update</h3>
+              <p>
+                Jump into our community channels for tournament alerts, team
+                activities, event announcements, and direct squad updates.
+              </p>
+            </div>
+            <div class="community-links">
+              <a
+                class="btn btn-primary"
+                href="https://discord.com/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Discord link
+              </a>
+              <a
+                class="btn btn-secondary"
+                href="https://wa.me/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                WhatsApp link
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="container">
+        <section class="newsletter reveal">
+          <div class="newsletter-copy">
+            <p class="eyebrow">Our newsletter</p>
+            <h2>Get the weekly drop before lobby lock</h2>
+            <p>
+              Match alerts, tournament updates, recruitment openings, and
+              highlight drops from Rusher Battalion Squad.
+            </p>
+            <div class="newsletter-points" aria-label="Newsletter benefits">
+              <span>Scrim alerts</span>
+              <span>Event reminders</span>
+              <span>Recruitment pings</span>
+            </div>
+          </div>
+          <form class="newsletter-form">
+            <label class="sr-only" for="newsletter-email">Email address</label>
+            <input
+              id="newsletter-email"
+              name="email"
+              type="email"
+              placeholder="Enter your email"
+            />
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </form>
+        </section>
+
+        <div class="footer-shell reveal">
+          <div class="footer-grid">
+            <div class="footer-brand-block">
+              <a class="brand footer-brand" href="#top">
+                <img
+                  class="brand-logo"
+                  src="image.png"
+                  alt="Battlegrounds Mobile India"
+                />
+              </a>
+              <p>
+                Competitive BGMI team built around smart calls, fearless pushes,
+                and a squad-first mindset for every tournament we enter.
+              </p>
+              <div class="footer-badges" aria-label="Team highlights">
+                <span>Custom Rooms</span>
+                <span>Open Tryouts</span>
+                <span>Weekly Scrims</span>
+              </div>
+            </div>
+
+            <div class="footer-column">
+              <h3>Navigation</h3>
+              <ul>
+                <li><a href="#top">Home</a></li>
+                <li><a href="#team">Our Squad</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h3>Contact Desk</h3>
+              <ul class="footer-contact-list">
+                <li><span>Recruitment</span><strong>Open for serious players</strong></li>
+                <li><span>Tournament Desk</span><strong>Ready for custom rooms</strong></li>
+                <li><span>Community</span><strong>Daily updates and match alerts</strong></li>
+              </ul>
+            </div>
+
+            <div class="footer-column footer-social-column">
+              <h3>Follow us</h3>
+              <p>
+                Catch roster updates, highlights, and tournament energy across
+                every platform.
+              </p>
+              <ul class="social-list">
+                <li>
+                  <a class="social-link social-instagram" href="https://www.instagram.com/asati_raja_/" target="_blank" rel="noreferrer" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <rect x="4.5" y="4.5" width="15" height="15" rx="4"></rect>
+                      <circle cx="12" cy="12" r="3.3"></circle>
+                      <circle cx="17.2" cy="6.9" r="1.1" class="social-dot"></circle>
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a class="social-link social-youtube" href="https://www.youtube.com/@CodeXGamerVlogs" target="_blank" rel="noreferrer" aria-label="YouTube">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <rect x="3.5" y="6.5" width="17" height="11" rx="3"></rect>
+                      <path d="M10 9.3l5 2.7-5 2.7z" class="social-fill"></path>
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a class="social-link social-linkedin" href="https://www.linkedin.com/in/bhanu-asati-155493253/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <rect x="4.5" y="4.5" width="15" height="15" rx="2"></rect>
+                      <circle cx="8.5" cy="8.5" r="1.5" class="social-fill"></circle>
+                      <path d="M7 11.5h3v7H7z" class="social-fill"></path>
+                      <path d="M11 11.5h3v1h.1c.4-.7 1.4-1.5 2.9-1.5 3.1 0 3.7 2 3.7 4.6v4.9h-3v-4.3c0-1.1 0-2.6-1.6-2.6s-1.8 1.3-1.8 2.6v4.3h-3z" class="social-fill"></path>
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a class="social-link social-x" href="https://x.com/BhanuAsati" target="_blank" rel="noreferrer" aria-label="X">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M6 5.5l12 13"></path>
+                      <path d="M17.6 5.5L6.4 18.5"></path>
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a class="social-link social-github" href="https://github.com/BHANUASATI" target="_blank" rel="noreferrer" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 2C6.5 2 2 6.5 2 12c0 4.4 2.9 8.2 6.8 9.5.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.5-1.1-4.5-4.8 0-1.1.4-2 .9-2.7-.1-.2-.4-1.2.1-2.5 0 0 .7-.2 2.5 1 .7-.2 1.5-.3 2.3-.3s1.6.1 2.3.3c1.8-1.2 2.5-1 2.5-1 .5 1.3.2 2.3.1 2.5.6.7.9 1.6.9 2.7 0 3.7-2.3 4.5-4.5 4.8.4.3.7.9.7 1.3v1.7c0 .3.2.6.7.5 4-1.3 6.8-5.1 6.8-9.5 0-5.5-4.5-10-10-10z" class="social-fill"></path>
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+              <div class="social-status">
+                <span>Recruitment Live</span>
+                <span>Highlights Active</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p>Copyright 2026 Rusher Battalion Squad. All rights reserved.</p>
+            <p>Made with ❤️ by <a href="https://bhanu-asati-portfolio.netlify.app/" target="_blank" rel="noreferrer" class="portfolio-link">Bhanu Asati</a> - Full Stack Developer & BGMI Enthusiast</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Application Form Modal -->
+    <div id="applicationModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>🎮 Join Rusher Battalion Squad</h2>
+          <button class="modal-close" type="button" aria-label="Close modal">&times;</button>
+        </div>
+        <form id="applicationForm" class="form-grid">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="age">Age *</label>
+            <input type="number" id="age" name="age" min="16" max="50" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="role">Preferred Role *</label>
+            <select id="role" name="role" required>
+              <option value="">Select Role</option>
+              <option value="IGL">IGL (In-Game Leader)</option>
+              <option value="Sniper">Sniper</option>
+              <option value="Assaulter">Assaulter</option>
+              <option value="Support">Support</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="experience">BGMI Experience *</label>
+            <select id="experience" name="experience" required>
+              <option value="">Select Experience</option>
+              <option value="beginner">Beginner (0-6 months)</option>
+              <option value="intermediate">Intermediate (6 months-2 years)</option>
+              <option value="advanced">Advanced (2+ years)</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="kd">K/D Ratio *</label>
+            <input type="number" id="kd" name="kd" step="0.1" min="0" max="10" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="matches">Matches Played *</label>
+            <input type="number" id="matches" name="matches" min="0" required>
+          </div>
+          
+          <div class="form-group full-width">
+            <label for="message">Why do you want to join our squad?</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+          </div>
+          
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Submit Application</button>
+            <button type="button" class="btn btn-ghost modal-close">Cancel</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Registration Form Modal -->
+    <div id="registrationModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>🏆 Tournament Registration</h2>
+          <button class="modal-close" type="button" aria-label="Close modal">&times;</button>
+        </div>
+        <form id="registrationForm" class="form-grid">
+          <div class="form-group">
+            <label for="reg-name">Team Name *</label>
+            <input type="text" id="reg-name" name="teamName" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="reg-email">Email Address *</label>
+            <input type="email" id="reg-email" name="email" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="reg-phone">Contact Number *</label>
+            <input type="tel" id="reg-phone" name="phone" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="tournament">Tournament *</label>
+            <select id="tournament" name="tournament" required>
+              <option value="">Select Tournament</option>
+              <option value="BGMI Squad Showdown">BGMI Squad Showdown</option>
+              <option value="Pro League Clash">Pro League Clash</option>
+              <option value="Community Cup Finals">Community Cup Finals</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="team-size">Team Size *</label>
+            <input type="number" id="team-size" name="teamSize" min="1" max="4" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="captain">Captain Name *</label>
+            <input type="text" id="captain" name="captain" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="team-members">Team Members (comma separated)</label>
+            <input type="text" id="team-members" name="teamMembers" placeholder="Player1, Player2, Player3">
+          </div>
+          
+          <div class="form-group">
+            <label for="experience-level">Experience Level *</label>
+            <select id="experience-level" name="experienceLevel" required>
+              <option value="">Select Level</option>
+              <option value="beginner">Beginner</option>
+              <option value="intermediate">Intermediate</option>
+              <option value="advanced">Advanced</option>
+            </select>
+          </div>
+          
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Register Now</button>
+            <button type="button" class="btn btn-ghost modal-close">Cancel</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
