@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Blog Data</h2>
+<div id="data"></div>
+
+<script>
+fetch("https://service.ireedindia.com/v1/blog?published=true&size=1000")
+  .then(res => res.json())
+  .then(result => {
+    console.log(result);
+
+    let container = document.getElementById("data");
+
+    result.data.forEach(blog => {
+      container.innerHTML += `<p>${blog.title}</p>`;
+    });
+  });
+</script>
+
+</body>
+</html>
